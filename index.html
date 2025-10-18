@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio - QAISER HUSSAIN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for better look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Deep Navy Background */
+            background-color: #0f172a; /* slate-900 */
+            color: #f1f5f9; /* slate-100 */
+        }
+        .section-heading {
+            /* Light accent line for dark background */
+            border-bottom: 2px solid #6366f1; /* indigo-500 */
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        .card-bg {
+            /* Slightly lighter background for content cards */
+            background-color: #1e293b; /* slate-800 */
+        }
+        /* Style for the timeline list markers */
+        .timeline-list li::marker {
+            color: #6366f1; /* indigo-500 */
+        }
+
+        /* --- Animation Styles --- */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-gray-900 shadow-2xl sticky top-0 z-50 border-b border-indigo-500/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-indigo-400 hover:text-indigo-300 transition duration-300">
+                QAISER HUSSAIN
+            </h1>
+            <nav class="space-x-6 hidden md:flex">
+                <a href="#about" class="text-gray-300 hover:text-indigo-400 font-medium transition duration-300">About</a>
+                <a href="#skills" class="text-gray-300 hover:text-indigo-400 font-medium transition duration-300">Skills</a>
+                <a href="#experience" class="text-gray-300 hover:text-indigo-400 font-medium transition duration-300">Journey</a>
+                <a href="#projects" class="text-gray-300 hover:text-indigo-400 font-medium transition duration-300">Projects</a>
+                <a href="#contact" class="text-gray-300 hover:text-indigo-400 font-medium transition duration-300">Contact</a>
+            </nav>
+            <button class="md:hidden text-gray-300 hover:text-indigo-400 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <section id="hero" class="text-center py-20 md:py-32 card-bg rounded-b-xl shadow-2xl mb-12">
+    
+    <img src="Images/git_hub.jpg" alt="Qaiser Hussain's Profile Picture" 
+         class="w-40 h-40 rounded-full mx-auto mb-6 object-cover shadow-lg border-4 border-indigo-500 transform transition-transform duration-300 hover:scale-105">
+    
+    <h2 class="text-5xl font-extrabold text-white mb-3">
+     <span class="text-indigo-400"> Qaiser Hussain</span>
+    </h2>
+    
+    <p class="text-xl md:text-2xl text-gray-300 font-light mb-8 max-w-3xl mx-auto">
+        AI Researcher | Machine Learning Engineer 
+    </p>
+    
+    <div class="flex flex-col items-center space-y-4 max-w-sm mx-auto">
+        
+        <a href="#projects" class="w-full bg-indigo-500 text-white font-semibold py-3 px-8 rounded-full shadow-lg shadow-indigo-500/50 hover:bg-indigo-600 transition duration-300 transform hover:scale-105">
+            View Portfolio
+        </a>
+        
+        <a href="https://www.linkedin.com/in/qaiser-hussainn/" target="_blank" class="w-full border-2 border-indigo-400 text-indigo-400 font-semibold py-3 px-8 rounded-full hover:bg-indigo-400 hover:text-white transition duration-300">
+            LinkedIn
+        </a>
+        
+        <a href="https://sites.google.com/view/inha-dia/members?authuser=0" target="_blank" class="w-full border-2 border-gray-400 text-gray-300 font-semibold py-3 px-8 rounded-full hover:bg-gray-700 transition duration-300">
+            Workplace
+        </a>
+    </div>
+</section>
+
+        <section id="about" class="py-12 card-bg rounded-xl shadow-xl mb-12 fade-in-section">
+            <div class="text-center mb-8">
+                <h3 class="text-3xl font-bold text-white section-heading">1. About Me</h3>
+            </div>
+            <div class="max-w-4xl mx-auto px-6">
+                <div class="space-y-6 text-lg text-gray-300">
+                    <p>
+                        I specialize in **machine learning**, **deep learning**, and data-driven applications, with hands-on experience in building end-to-end systems using **Python**, **TensorFlow**, and front-end web technologies.
+                    </p>
+                    <p>
+                        As a developer, I enjoy designing clean, efficient, and scalable solutions — whether it’s developing intelligent models, working with real-world data, or creating interactive web platforms.
+                    </p>
+                    <p>
+                        Alongside my development work, I’ve conducted research in battery health prediction and domain adaptation during my Master’s in Computer Engineering at **Kongju National University, South Korea**, where I worked as a Graduate Research Assistant in the Data Intelligence Lab. My research focuses on multi-source learning, ensemble models, and time-series prediction for battery state-of-health estimation.
+                    </p>
+                    <p>
+                        I’m passionate about combining AI and software engineering to build smarter, data-driven systems that make a real impact.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-12 card-bg rounded-xl shadow-xl mb-12 fade-in-section">
+            <div class="text-center mb-8">
+                <h3 class="text-3xl font-bold text-white section-heading">2. Technical Skills & Tools</h3>
+            </div>
+            <div class="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-gray-900 rounded-lg border-t-4 border-indigo-600 shadow-inner">
+                    <h4 class="text-xl font-semibold text-indigo-400 mb-4">Programming & Core</h4>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Python</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Java</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">JavaScript</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Git</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">VS Code</span>
+                    </div>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-lg border-t-4 border-indigo-600 shadow-inner">
+                    <h4 class="text-xl font-semibold text-indigo-400 mb-4">AI & Deep Learning</h4>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">TensorFlow</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Keras</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">scikit-learn</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Transfer Learning</span>
+                    </div>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-lg border-t-4 border-indigo-600 shadow-inner">
+                    <h4 class="text-xl font-semibold text-indigo-400 mb-4">Data Analysis & Environment</h4>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Pandas</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Numpy</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Matplotlib</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Seaborn</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Jupyter Notebook</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Google Colab</span>
+                        <span class="bg-gray-700 text-gray-200 text-sm font-medium px-3 py-1 rounded-full">Anaconda</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="experience" class="py-12 card-bg rounded-xl shadow-xl mb-12 fade-in-section">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold text-white section-heading">3. Professional Journey</h3>
+            </div>
+            <div class="max-w-3xl mx-auto px-6 space-y-12">
+                <div class="mb-10">
+                    <h4 class="text-2xl font-bold text-indigo-400 mb-6">🎓 Education</h4>
+                    <div class="space-y-8">
+                        <div class="relative pl-8 border-l-4 border-indigo-600">
+                            <div class="absolute w-4 h-4 bg-indigo-400 rounded-full mt-1 -left-2 border-2 border-gray-900"></div>
+                            <h5 class="text-xl font-bold text-white">Master's in Computer Engineering</h5>
+                            <p class="text-indigo-400 font-medium">Kongju National University, South Korea</p>
+                            <p class="text-sm text-gray-400 mb-2">Sept 2023 - Sept 2025 | CGPA: 4.1/4.5</p>
+                            <ul class="list-disc pl-5 text-gray-300 space-y-1 timeline-list">
+                                <li>Thesis: Prediction of Remaining Useful Life using partial discharge data and State of Health of battery through multi-source domain adaptation.</li>
+                            </ul>
+                        </div>
+                        <div class="relative pl-8 border-l-4 border-indigo-600">
+                            <div class="absolute w-4 h-4 bg-indigo-400 rounded-full mt-1 -left-2 border-2 border-gray-900"></div>
+                            <h5 class="text-xl font-bold text-white">Bachelor's in Software Engineering</h5>
+                            <p class="text-indigo-400 font-medium">Comsats University Islamabad</p>
+                            <p class="text-sm text-gray-400 mb-2">Feb 2016 - Sept 2020 | 70%</p>
+                            <ul class="list-disc pl-5 text-gray-300 space-y-1 timeline-list">
+                                <li>Final Year Project: Destination Pakistan (a web-based travel project).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-2xl font-bold text-indigo-400 mb-6">💼 Work Experience</h4>
+                    <div class="space-y-8">
+                        <div class="relative pl-8 border-l-4 border-indigo-600">
+                            <div class="absolute w-4 h-4 bg-indigo-400 rounded-full mt-1 -left-2 border-2 border-gray-900"></div>
+                            <h5 class="text-xl font-bold text-white">Machine Learning Engineer (Graduate Research Assistant)</h5>
+                            <p class="text-indigo-400 font-medium">Data Intelligence Lab. (Data-centric AI, Stream data mining, Graph mining)</p>
+                            <p class="text-sm text-gray-400 mb-2">2023 - 2025</p>
+                            <ul class="list-disc pl-5 text-gray-300 space-y-1 timeline-list">
+                                <li>Assisted in the development and maintenance of Python-based ML applications, focusing on **reproducibility and performance**.</li>
+                                <li>Integrated AI models (LSTM, ConvLSTM, Transformer) into pipelines for **predictive analysis and testing**.</li>
+                                <li>Designed and implemented data pipelines for large-scale time-series datasets, including extraction, cleaning, and preprocessing.</li>
+                                <li>Participated in debugging, testing, and code review to ensure model and application quality.</li>
+                            </ul>
+                        </div>
+                        <div class="relative pl-8 border-l-4 border-indigo-600">
+                            <div class="absolute w-4 h-4 bg-indigo-400 rounded-full mt-1 -left-2 border-2 border-gray-900"></div>
+                            <h5 class="text-xl font-bold text-white">Front-end Developer</h5>
+                            <p class="text-indigo-400 font-medium">HSNA Technologies</p>
+                            <p class="text-sm text-gray-400 mb-2">2021 - 2022</p>
+                            <ul class="list-disc pl-5 text-gray-300 space-y-1 timeline-list">
+                                <li>Planned and designed the structure and visual layout of web pages.</li>
+                                <li>Developed website features using **JavaScript, jQuery, HTML/CSS** to enhance the user experience.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-12 card-bg rounded-xl shadow-xl mb-12 fade-in-section">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold text-white section-heading">4. Key Projects</h3>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto px-6">
+                <div class="bg-gray-900 p-6 rounded-xl border-t-4 border-indigo-500 shadow-2xl hover:shadow-indigo-500/30 transition duration-300 transform hover:-translate-y-1">
+                    <h4 class="text-2xl font-bold text-white mb-2">AI Vehicle Battery Management System (BMS)</h4>
+                    <p class="text-indigo-400 mb-3 text-sm font-semibold">TensorFlow, Time-Series, ConvLSTM, RUL Prediction</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Led development of an intelligent BMS focused on predicting **Remaining Useful Life (RUL)** using partial discharge data (NASA battery dataset). Engineered data pipelines and compared GPR, CNN, LSTM, and **ConvLSTM** models, achieving top performance with **ConvLSTM (RMSE ~0.082)**.
+                    </p>
+                    <p class="text-xs text-gray-500 mt-2">
+                        *Funded by MSS Technology Development Program and NRF’s Regional Innovation Strategy.*
+                    </p>
+                    <div class="flex items-center mt-3">
+                        <a href="https://www.mdpi.com/2079-9292/13/17/3475" target="_blank" class="text-sm text-indigo-400 hover:text-indigo-300 font-medium mr-4 flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            View Research
+                        </a>
+                        <a href="https://github.com/qaiserhuss/Development-of-AI-battery-management-System" target="_blank" class="text-sm text-indigo-400 hover:text-indigo-300 font-medium mr-4 flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
+                            GitHub Repo
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border-t-4 border-indigo-500 shadow-2xl hover:shadow-indigo-500/30 transition duration-300 transform hover:-translate-y-1">
+                    <h4 class="text-2xl font-bold text-white mb-2">Sentiment Analysis & Content Classification</h4>
+                    <p class="text-indigo-400 mb-3 text-sm font-semibold">NLP, BERT/DistilBERT, Python, ML/AI</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Optimized content classification for reviews and social media using **AI/NLP**. Applied comprehensive NLP preprocessing and implemented Logistic Regression, LSTM, and **fine-tuned Transformer models (BERT)**. Achieved **90% accuracy** with Transformer-based models.
+                    </p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border-t-4 border-indigo-500 shadow-2xl hover:shadow-indigo-500/30 transition duration-300 transform hover:-translate-y-1">
+                    <h4 class="text-2xl font-bold text-white mb-2">Breast Cancer Histology Classifier</h4>
+                    <p class="text-indigo-400 mb-3 text-sm font-semibold">Deep Learning, CNN, Computer Vision</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Developed a deep learning-based histology classifier (CancerNet) to distinguish benign vs. malignant breast cancer tissue. Utilized **CNN-based architectures** and a large image-patch dataset, demonstrating expertise in computer vision tasks and image classification.
+                    </p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border-t-4 border-indigo-500 shadow-2xl hover:shadow-indigo-500/30 transition duration-300 transform hover:-translate-y-1">
+                    <h4 class="text-2xl font-bold text-white mb-2">Python-based AI Chatbot</h4>
+                    <p class="text-indigo-400 mb-3 text-sm font-semibold">Python, Flask, Deployment, Interactive AI</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Built and **deployed a Python-based AI chatbot** using Flask for interactive content delivery and as a Python Trainer. This project demonstrates the ability to integrate AI into real-world systems, handling user queries and executing predefined tasks reliably.
+                    </p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border-t-4 border-indigo-500 shadow-2xl hover:shadow-indigo-500/30 transition duration-300 transform hover:-translate-y-1">
+                    <h4 class="text-2xl font-bold text-white mb-2">Destination Pakistan (FYP)</h4>
+                    <p class="text-indigo-400 mb-3 text-sm font-semibold">Web Development, JavaScript, HTML/CSS</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        My final year project at Comsats University. Developed a complete web-based travel planning and information portal focused on promoting tourism within Pakistan.
+                    </p>
+                </div>
+                <div class="hidden lg:block"></div> 
+            </div>
+        </section>
+
+        <section id="contact" class="py-16 card-bg rounded-xl shadow-xl mb-12 fade-in-section">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold text-white section-heading">5. Get In Touch</h3>
+                <p class="text-lg text-gray-400 mt-4">
+                    Have a project idea or a question? Send me a message!
+                </p>
+            </div>
+            <div class="max-w-2xl mx-auto px-6">
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Name</label>
+                        <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:ring-indigo-500 focus:border-indigo-500" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email</label>
+                        <input type="email" id="email" placeholder="you@example.com" class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:ring-indigo-500 focus:border-indigo-500" required>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-300 mb-1">Message</label>
+                        <textarea id="message" rows="4" placeholder="How can I help you?" class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:ring-indigo-500 focus:border-indigo-500" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-500 text-white font-semibold py-3 rounded-lg shadow-lg shadow-indigo-500/50 hover:bg-indigo-600 transition duration-300 transform hover:scale-[1.01]">
+                        Send Message
+                    </button>
+                </form>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-6 mt-12 border-t border-indigo-500/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2025 QAISER HUSSAIN. All rights reserved. | Built with <span class="text-indigo-400">Tailwind CSS</span>.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll('.fade-in-section');
+
+            const observerOptions = {
+                root: null, // observes intersections relative to the viewport
+                rootMargin: '0px',
+                threshold: 0.1 // trigger when 10% of the element is visible
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    // If the element is intersecting the viewport
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        // Stop observing the element once it's visible
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            // Start observing each section
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+
+</body>
+</html>
